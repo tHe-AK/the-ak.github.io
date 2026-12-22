@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en" data-beasties-container>
+  <head>
+    <meta charset="utf-8">
+    <title>
+      Nibble Codes | Base64 Encoder &amp; Decoder — Fast, Private UTF-8 &amp;
+      File Tool
+    </title>
+    <base href="/proj/base64-converter/">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Free client-side Base64 encoder and decoder for UTF-8 text and local files. Supports Base64URL, padding options, batch lines, and instant copy with zero uploads.">
+    <meta name="keywords" content="base64 encoder, base64 decoder, base64 converter online, base64 encode decode, base64url encoder decoder online, utf-8 base64 converter emoji, encode file to base64 without upload, decode base64 to file browser, client-side base64 tool, base64 data uri generator">
+    <meta name="theme-color" content="#f8f7f5">
+    <link rel="canonical" href="https://the-ak.github.io/proj/base64-converter/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nibble Codes | Base64 Encoder &amp; Decoder — Fast, Private UTF-8 &amp; File Tool">
+    <meta property="og:description" content="Free client-side Base64 encoder and decoder for UTF-8 text and local files. Supports Base64URL, padding options, batch lines, and instant copy with zero uploads.">
+    <meta property="og:url" content="https://the-ak.github.io/proj/base64-converter/">
+    <meta property="og:site_name" content="Nibble Codes">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nibble Codes | Base64 Encoder &amp; Decoder — Fast, Private UTF-8 &amp; File Tool">
+    <meta name="twitter:description" content="Free client-side Base64 encoder and decoder for UTF-8 text and local files. Supports Base64URL, padding options, batch lines, and instant copy with zero uploads.">
+
+    <!-- Structured Data: WebApplication -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Nibble Codes | Base64 Encoder & Decoder",
+        "url": "https://the-ak.github.io/proj/base64-converter/",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires a modern browser with JavaScript enabled",
+        "description": "Free client-side Base64 encoder and decoder for UTF-8 text and local files. Supports Base64URL, padding options, batch lines, and instant copy with zero uploads.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "100% client-side UTF-8 safe Base64 encoding and decoding",
+          "Standard Base64 (RFC 4648 §4) and Base64URL (RFC 4648 §5)",
+          "Configurable padding and MIME/PEM line wrapping",
+          "Local file encode and decode up to 10 MiB with SHA-256 preview",
+          "Data URI prefixing and automatic stripping",
+          "Fatal UTF-8 decode validation and hex preview",
+          "Batch line-by-line conversion with per-line errors"
+        ]
+      }
+    </script>
+
+    <!-- Structured Data: BreadcrumbList -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://the-ak.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Utilities",
+            "item": "https://the-ak.github.io/proj/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Base64 Encoder & Decoder",
+            "item": "https://the-ak.github.io/proj/base64-converter/"
+          }
+        ]
+      }
+    </script>
+
+    <!-- Structured Data: FAQPage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is Base64 encryption? Can I use it to protect passwords or secrets?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Base64 is a reversible binary-to-text encoding scheme, not encryption. Anyone can decode Base64 instantly without a key. Never use it to hide passwords, API keys, tokens, or sensitive personal data."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between Standard Base64 and Base64URL?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Standard Base64 (RFC 4648 §4) uses + and / as its 62nd and 63rd characters and typically pads with =. Base64URL (RFC 4648 §5) replaces + with - and / with _ so encoded strings are safe inside URLs, query parameters, filenames, and JWT tokens without percent-encoding."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this tool handle UTF-8 text, emojis, and accented characters properly?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Unlike naive btoa()/atob() tools that fail or corrupt multi-byte characters, this converter uses TextEncoder and TextDecoder with fatal UTF-8 validation so emojis, CJK scripts, accented characters, and combining marks round-trip accurately."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the maximum file size supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Both file encoding and decoding support payloads up to 10 MiB (10,485,760 bytes). Oversized payloads are rejected before allocating large buffers to keep your browser responsive."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are my text or files uploaded to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Never. All encoding, decoding, file reading, and SHA-256 hashing run 100% locally in your browser memory. Input content, filenames, MIME types, and outputs are never transmitted or saved to localStorage, cookies, or analytics."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CV61DS22V2"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        window.dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-CV61DS22V2');
+    </script>
+
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1969826557593579" crossorigin="anonymous"></script>
+  <style>:root{color-scheme:light;--bg:#f8f7f5;--surface:#ffffff;--surface-subtle:#f3f1ee;--surface-hover:#ece9e4;--border:#e5e1dc;--border-strong:#cfc9c1;--text:#24222e;--text-secondary:#595566;--text-muted:#6c6779;--accent:#5b45dc;--accent-hover:#4934c4;--accent-soft:#efecff;--accent-text:#4632b8;--success:#1f7a58;--success-bg:#e7f6f0;--success-dot:#369e76;--warning:#8a5600;--warning-bg:#fff6e5;--warning-border:#f0d49a;--danger:#b42318;--danger-bg:#fef3f2;--danger-border:#f4c7c3;--shadow:0 8px 26px rgb(40 34 24 / 5%);--font-sans:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;--font-mono:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}*,*:before,*:after{box-sizing:border-box}html{background:var(--bg);color:var(--text);font-family:var(--font-sans);scroll-behavior:smooth}body{margin:0;min-width:320px;min-height:100vh;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}</style><link rel="stylesheet" href="styles-4AJLIAB2.css" media="print" data-beasties-media="all"><noscript><link rel="stylesheet" href="styles-4AJLIAB2.css"></noscript></head>
+  <body>
+    <nc-root></nc-root>
+  <script src="main-3I4X6QRT.js" type="module"></script><script>document.querySelectorAll('link[data-beasties-media]').forEach(function(l){l.media=l.getAttribute('data-beasties-media');l.removeAttribute('data-beasties-media')})</script></body>
+</html>

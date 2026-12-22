@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en" data-beasties-container>
+  <head>
+    <meta charset="utf-8">
+    <title>Nibble Codes | Word &amp; Character Counter — Live Unicode Stats</title>
+    <base href="/proj/word-counter/">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Count words, graphemes, characters, lines, paragraphs &amp; reading time live in your browser. Unicode-aware, private, zero uploads, instant stats.">
+    <meta name="theme-color" content="#f8f7f5">
+    <link rel="canonical" href="https://the-ak.github.io/proj/word-counter/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nibble Codes">
+    <meta property="og:title" content="Nibble Codes | Word &amp; Character Counter — Live Unicode Stats">
+    <meta property="og:description" content="Count words, graphemes, characters, lines, paragraphs &amp; reading time live in your browser. Unicode-aware, private, zero uploads, instant stats.">
+    <meta property="og:url" content="https://the-ak.github.io/proj/word-counter/">
+    <meta property="og:image" content="https://the-ak.github.io/proj/word-counter/og-word-counter.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nibble Codes | Word &amp; Character Counter — Live Unicode Stats">
+    <meta name="twitter:description" content="Count words, graphemes, characters, lines, paragraphs &amp; reading time live in your browser. Unicode-aware, private, zero uploads, instant stats.">
+    <meta name="twitter:image" content="https://the-ak.github.io/proj/word-counter/og-word-counter.png">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "Nibble Codes | Word & Character Counter",
+            "url": "https://the-ak.github.io/proj/word-counter/",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Any",
+            "description": "Count words, graphemes, characters, lines, paragraphs & reading time live in your browser. Unicode-aware, private, zero uploads, instant stats.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "browserRequirements": "Requires JavaScript. Runs 100% locally in the browser."
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://the-ak.github.io/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Utilities",
+                "item": "https://the-ak.github.io/proj/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Word & Character Counter",
+                "item": "https://the-ak.github.io/proj/word-counter/"
+              }
+            ]
+          },
+          {
+            "@type": "HowTo",
+            "name": "How to check word count, character limits, and keyword density",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Paste text or open a local file",
+                "text": "Type, paste plain text, or drag and drop a local .txt or .md file (up to 5 MB) into the editor."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Review live Unicode statistics",
+                "text": "Check words, grapheme-aware characters with and without whitespace, lines, paragraphs, and reading time at 200 WPM."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Inspect limits, density, and export stats",
+                "text": "Open SEO & Social Limits, Keyword Density, or Encoding Metrics, then copy or download summary statistics as JSON or CSV."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How are contractions and hyphenated words counted?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Internal straight or curly apostrophes (' and ’) and hyphens (-) join Unicode letters and numbers, so contractions like can't and hyphenated words like mother-in-law count as 1 word."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How are emoji and combining accents counted?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The counter uses Intl.Segmenter grapheme segmentation when available so ZWJ emoji sequences and combining marks count as 1 character. If unavailable, it falls back to Unicode code points. UTF-16 code units and UTF-8 bytes are also available in Developer Metrics."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How is reading time calculated?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Reading time defaults to 200 words per minute (customizable between 100 and 400 WPM). Empty text shows 0 min, nonzero text under one minute shows < 1 min, and longer texts round up cleanly. Speaking time defaults to 130 WPM."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is my text uploaded or saved?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. All counting, keyword analysis, file reading, and exports run 100% locally in your browser. Your text is never uploaded, logged, or saved to browser storage."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How are lines and paragraphs counted?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Lines split on CRLF, LF, or CR line breaks, with empty input reporting 0 lines and a trailing break adding a final line. Paragraphs count non-empty blocks separated by one or more blank lines after trimming overall input."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CV61DS22V2"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        window.dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-CV61DS22V2');
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1969826557593579" crossorigin="anonymous"></script>
+  <style>:root{--bg:#f8f7f5;--surface:#ffffff;--surface-alt:#f2f0ec;--text:#1f1d28;--text-muted:#524f63;--border:#ddd8cf;--border-strong:#bdb6aa;--accent:#4c3fd9;--accent-hover:#3b2fb8;--accent-soft:#eeecfc;--accent-text:#ffffff;--ok:#146c43;--ok-soft:#e6f4ec;--near:#8a5300;--near-soft:#fff4df;--over:#b42318;--over-soft:#fef0ee;--shadow:0 1px 2px rgba(31, 29, 40, .06), 0 8px 24px rgba(31, 29, 40, .04);color-scheme:light}*{box-sizing:border-box}html{background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;line-height:1.5;-webkit-text-size-adjust:100%}body{margin:0;min-width:320px;min-height:100vh;background:var(--bg);color:var(--text)}</style><link rel="stylesheet" href="styles-LKXEOLU6.css" media="print" data-beasties-media="all"><noscript><link rel="stylesheet" href="styles-LKXEOLU6.css"></noscript></head>
+  <body>
+    <nc-root></nc-root>
+  <script src="main-QMZKWJ2U.js" type="module"></script><script>document.querySelectorAll('link[data-beasties-media]').forEach(function(l){l.media=l.getAttribute('data-beasties-media');l.removeAttribute('data-beasties-media')})</script></body>
+</html>

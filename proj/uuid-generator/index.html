@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en" data-beasties-container>
+  <head>
+    <meta charset="utf-8">
+    <title>
+      Nibble Codes | UUID Generator — Free Secure v4, v7 &amp; Bulk Export
+    </title>
+    <base href="/proj/uuid-generator/">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Generate cryptographically secure UUID v4, v7, NIL &amp; MAX IDs in bulk (up to 10,000) in your browser. Free, private, Web Crypto API, instant export.">
+    <meta name="theme-color" content="#f8f7f5">
+    <link rel="canonical" href="https://the-ak.github.io/proj/uuid-generator/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nibble Codes">
+    <meta property="og:title" content="Nibble Codes | UUID Generator — Free Secure v4, v7 &amp; Bulk Export">
+    <meta property="og:description" content="Generate cryptographically secure UUID v4, v7, NIL &amp; MAX IDs in bulk (up to 10,000) in your browser. Free, private, Web Crypto API, instant export.">
+    <meta property="og:url" content="https://the-ak.github.io/proj/uuid-generator/">
+    <meta property="og:image" content="https://the-ak.github.io/proj/uuid-generator/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nibble Codes | UUID Generator — Free Secure v4, v7 &amp; Bulk Export">
+    <meta name="twitter:description" content="Generate cryptographically secure UUID v4, v7, NIL &amp; MAX IDs in bulk (up to 10,000) in your browser. Free, private, Web Crypto API, instant export.">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "Nibble Codes | UUID Generator",
+            "url": "https://the-ak.github.io/proj/uuid-generator/",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires a browser with Web Crypto API support.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "description": "Free client-side UUID generator supporting RFC 9562 v4, time-ordered v7, random-node v1, NIL, and MAX UUIDs with bulk export (.txt, .csv, .json, .sql) and local inspector/validator."
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://the-ak.github.io/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Utilities",
+                "item": "https://the-ak.github.io/proj/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "UUID Generator",
+                "item": "https://the-ak.github.io/proj/uuid-generator/"
+              }
+            ]
+          },
+          {
+            "@type": "HowTo",
+            "name": "How to generate bulk UUIDs and inspect a UUID v7 timestamp",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Select UUID version and count",
+                "text": "Choose UUID v4 (random) or UUID v7 (time-ordered RFC 9562), pick a quick preset or enter a count between 1 and 10,000, and click Generate."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Format and export without regenerating",
+                "text": "Toggle uppercase, hyphens, braces, URN prefix, quotes, or delimiter. Copy individual rows, Copy All, or download as .txt, .csv, .json, or .sql."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Inspect any UUID locally",
+                "text": "Switch to the Inspector / Validator tab and paste any UUID to check RFC syntax, version, variant bits, and embedded Unix timestamp for v7 or Gregorian timestamp for v1."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is the difference between UUID v4 and UUID v7?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "UUID v4 uses 122 bits of pure cryptographic randomness, making values unpredictable and evenly distributed. UUID v7 (RFC 9562) prefixes a 48-bit Unix millisecond timestamp before random bits, so identifiers sort chronologically and improve database B-tree index locality."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does this tool generate random UUIDs securely?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It exclusively uses the browser Web Crypto API (crypto.randomUUID() with a strict crypto.getRandomValues() fallback). Insecure Math.random() fallbacks are never used, and generated IDs never leave your device."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the probability of a UUID v4 collision?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "UUID v4 has 122 random bits (over 5.3 undecillion possible values). Generating 1 billion UUIDs every second for roughly 85 years gives around a 50% chance of a single collision, though applications still enforce database uniqueness constraints."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is a GUID the same as a UUID?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. GUID (Globally Unique Identifier) is Microsoft's term for the same 128-bit identifier standard defined in RFC 4122 and updated in RFC 9562 as UUID (Universally Unique Identifier)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I use UUIDs as passwords, API keys, or session tokens?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. UUIDs are identifiers for development, testing, and records—not authentication secrets or credentials. Use dedicated CSPRNG token generators (256+ bits) and proper password hashing for security credentials."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CV61DS22V2"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        window.dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-CV61DS22V2');
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1969826557593579" crossorigin="anonymous"></script>
+  <style>:root{--bg:#f8f7f5;--surface:#ffffff;--surface-muted:#f3f1ed;--surface-inset:#faf9f7;--border:#e5e1dc;--border-strong:#d3cec7;--text:#23212c;--text-muted:#5f5b6a;--text-subtle:#6e6a79;--accent:#5540d9;--accent-hover:#4431bd;--accent-soft:#efecff;--accent-soft-text:#342396;--ok-bg:#e8f6ef;--ok-text:#176044;--ok-dot:#2f9b71;--err-bg:#fdeeee;--err-text:#8c1f1f;--err-border:#efbaba;--warn-bg:#fff6e5;--warn-text:#744905;--shadow:0 8px 26px rgb(40 34 24 / 5%);--mono:"JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}*{box-sizing:border-box}html{background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif}body{margin:0;min-width:320px;min-height:100vh}</style><link rel="stylesheet" href="styles-ZTWITORR.css" media="print" data-beasties-media="all"><noscript><link rel="stylesheet" href="styles-ZTWITORR.css"></noscript></head>
+  <body>
+    <nc-root></nc-root>
+  <script src="main-FMMWONGT.js" type="module"></script><script>document.querySelectorAll('link[data-beasties-media]').forEach(function(l){l.media=l.getAttribute('data-beasties-media');l.removeAttribute('data-beasties-media')})</script></body>
+</html>

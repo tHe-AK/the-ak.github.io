@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en" data-beasties-container>
+  <head>
+    <meta charset="utf-8">
+    <title>Nibble Codes | URL Encoder &amp; Decoder — Parse &amp; Edit Query Params</title>
+    <base href="/proj/url-encoder/">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Encode and decode URL components, parse full URLs, and edit query params locally in your browser. Free, private, duplicate-key safe, no uploads.">
+    <meta name="keywords" content="url encoder, url decoder, url encode online, url decode online, encodeuricomponent online tool, query string parser editor, parse url duplicate keys, rfc 3986 url encoder, remove utm parameters from url">
+    <meta name="theme-color" content="#f8f7f5">
+    <link rel="canonical" href="https://the-ak.github.io/proj/url-encoder/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nibble Codes">
+    <meta property="og:title" content="Nibble Codes | URL Encoder &amp; Decoder — Parse &amp; Edit Query Params">
+    <meta property="og:description" content="Encode and decode URL components, parse full URLs, and edit query params locally in your browser. Free, private, duplicate-key safe, no uploads.">
+    <meta property="og:url" content="https://the-ak.github.io/proj/url-encoder/">
+    <meta property="og:image" content="https://the-ak.github.io/proj/url-encoder/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nibble Codes | URL Encoder &amp; Decoder — Parse &amp; Edit Query Params">
+    <meta name="twitter:description" content="Encode and decode URL components, parse full URLs, and edit query params locally in your browser. Free, private, duplicate-key safe, no uploads.">
+    <meta name="twitter:image" content="https://the-ak.github.io/proj/url-encoder/og-image.png">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "Nibble Codes URL Encoder & Decoder",
+            "url": "https://the-ak.github.io/proj/url-encoder/",
+            "description": "Encode and decode URL components, parse full URLs, and edit query params locally in your browser. Free, private, duplicate-key safe, no uploads.",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires JavaScript",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://the-ak.github.io/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Utilities",
+                "item": "https://the-ak.github.io/proj/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "URL Encoder & Decoder",
+                "item": "https://the-ak.github.io/proj/url-encoder/"
+              }
+            ]
+          },
+          {
+            "@type": "HowTo",
+            "name": "How to encode a URL component and edit query parameters safely",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Choose the right mode",
+                "text": "Select Component mode for query values and path segments, Full URL mode to parse and edit complete URLs, or Batch mode for multiple lines."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Enter or paste your text",
+                "text": "Paste a string or URL. Processing happens 100% locally in your browser with zero network requests."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Edit or inspect parameters",
+                "text": "In Full URL mode, add, reorder, toggle, sort, or strip tracking parameters while preserving duplicate keys and fragments."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Copy or export safely",
+                "text": "Copy the encoded result, rebuilt URL, JSON export, or download batch output as TXT or CSV."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is the difference between encodeURI and encodeURIComponent?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "encodeURI preserves structural URL delimiters such as :, /, ?, &, =, and # so a complete URL stays valid. encodeURIComponent encodes those delimiters as well, making it ideal for individual query parameter keys, values, and path segments."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "When should a space be encoded as %20 versus +?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Use %20 in URL paths and strict RFC 3986 components, where + remains a literal plus sign. Use + only for application/x-www-form-urlencoded query strings such as URLSearchParams output."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does this tool preserve duplicate query parameters and fragments?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Full URL mode stores query parameters as an ordered list rather than an object map, preserving repeated keys like ?tag=a&tag=b, empty values, and #hash fragments verbatim."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is my URL or query string uploaded to a server?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. All encoding, decoding, parsing, and export run strictly in memory inside your browser. The app never fetches entered URLs, stores them, or sends them to analytics."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is URL encoding the same as encryption?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. URL encoding is a reversible formatting standard that safely represents reserved and non-ASCII characters in URLs. It provides zero confidentiality or encryption."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CV61DS22V2"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        window.dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-CV61DS22V2');
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1969826557593579" crossorigin="anonymous"></script>
+  <style>:root{--bg:#f8f7f5;--surface:#ffffff;--surface-alt:#f2f1ed;--text:#1f1d28;--text-muted:#524f61;--border:#dddad2;--border-strong:#bdb8ac;--accent:#4338ca;--accent-hover:#3730a3;--accent-soft:#eef2ff;--accent-text:#ffffff;--error-bg:#fef2f2;--error-border:#dc2626;--error-text:#991b1b;--warn-bg:#fffbeb;--warn-border:#d97706;--warn-text:#92400e;--info-bg:#eff6ff;--info-border:#2563eb;--info-text:#1e40af;--ok-bg:#ecfdf5;--ok-border:#059669;--ok-text:#065f46;--mono:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;--sans:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;--radius:10px;--radius-sm:6px}*,*:before,*:after{box-sizing:border-box}html{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.5;-webkit-text-size-adjust:100%}body{margin:0;min-width:320px;min-height:100vh;overflow-x:hidden}</style><link rel="stylesheet" href="styles-U36B75UI.css" media="print" data-beasties-media="all"><noscript><link rel="stylesheet" href="styles-U36B75UI.css"></noscript></head>
+  <body>
+    <nc-root></nc-root>
+  <script src="main-VGE5BYXP.js" type="module"></script><script>document.querySelectorAll('link[data-beasties-media]').forEach(function(l){l.media=l.getAttribute('data-beasties-media');l.removeAttribute('data-beasties-media')})</script></body>
+</html>
