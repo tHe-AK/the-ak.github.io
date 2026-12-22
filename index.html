@@ -1,138 +1,25 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Nibble Codes brings together simple, useful browser tools.">
-  <meta name="theme-color" content="#f5f6f8">
-  <title>Nibble Codes — Small tools for everyday tasks</title>
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="css/catalog.css">
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CV61DS22V2"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){window.dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-CV61DS22V2');
-  </script>
-  <!-- Google AdSense -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1969826557593579"
-    crossorigin="anonymous"></script>
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to tools</a>
-
-  <header class="site-header">
-    <div class="page-width header-content">
-      <a class="brand" href="./" aria-label="Nibble Codes home">
-        <span class="brand-mark" aria-hidden="true">n</span>
-        <span>Nibble Codes</span>
-      </a>
-      <nav aria-label="Main navigation">
-        <a href="#tools">Tools</a>
-        <a href="#about">About</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main" class="page-width">
-    <section class="intro" aria-labelledby="page-title">
-      <p class="eyebrow">A growing collection</p>
-      <h1 id="page-title">Small tools for everyday tasks.</h1>
-      <p class="intro-copy">Browse the utilities below and open one in its own page.</p>
-      <a class="intro-link" href="#tools">Browse tools <span aria-hidden="true">↓</span></a>
-      <div class="intro-decoration" aria-hidden="true">
-        <span class="decoration-tile decoration-tile-one">ID</span>
-        <span class="decoration-tile decoration-tile-two">⌕</span>
-        <span class="decoration-tile decoration-tile-three">+</span>
-      </div>
-    </section>
-
-    <section id="tools" class="tools-section" aria-labelledby="tools-title">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">The collection</p>
-          <h2 id="tools-title">Available tools</h2>
-        </div>
-        <label class="search-box">
-          <span class="visually-hidden">Search tools</span>
-          <span class="search-symbol" aria-hidden="true"></span>
-          <input id="tool-search" type="search" placeholder="Search tools" autocomplete="off">
-        </label>
-      </div>
-      <p id="tool-status" class="tool-status" aria-live="polite">Showing all tools</p>
-
-      <div id="tool-grid" class="tool-grid">
-        <article class="tool-card" data-search="id generator identifiers developer">
-          <div class="tool-card-top">
-            <span class="tool-mark tool-mark-blue" aria-hidden="true">ID</span>
-            <span class="tool-category">Developer tool</span>
-          </div>
-          <div class="tool-card-content">
-            <h3>ID Generator</h3>
-            <p>Generate identifiers for your projects and workflows.</p>
-          </div>
-          <a class="tool-action" href="proj/id-generator/">
-            Open ID Generator <span aria-hidden="true">↗</span>
-          </a>
-        </article>
-
-        <article class="tool-card" data-search="paper scanner document camera jscanify image">
-          <div class="tool-card-top">
-            <span class="tool-mark tool-mark-orange" aria-hidden="true">PS</span>
-            <span class="tool-category">Camera utility</span>
-          </div>
-          <div class="tool-card-content">
-            <h3>Paper Scanner</h3>
-            <p>Highlight paper edges in a live camera view. Camera access is required.</p>
-          </div>
-          <a class="tool-action" href="proj/jscanify/">
-            Open Paper Scanner <span aria-hidden="true">↗</span>
-          </a>
-        </article>
-      </div>
-      <p id="no-results" class="no-results" hidden>No tools match that search. Try another term.</p>
-    </section>
-
-    <section id="about" class="about-section" aria-labelledby="about-title">
-      <p class="eyebrow">About this collection</p>
-      <h2 id="about-title">Useful things, kept simple.</h2>
-      <p>Each tool has its own page. New utilities will be added to this collection as they become available.</p>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="page-width footer-content">
-      <a class="brand footer-brand" href="./" aria-label="Nibble Codes home">
-        <span class="brand-mark" aria-hidden="true">n</span>
-        <span>Nibble Codes</span>
-      </a>
-      <a class="back-to-top" href="#main">Back to top ↑</a>
-    </div>
-  </footer>
-
-  <script>
-    const searchInput = document.getElementById("tool-search");
-    const toolCards = Array.from(document.querySelectorAll(".tool-card"));
-    const toolStatus = document.getElementById("tool-status");
-    const noResults = document.getElementById("no-results");
-
-    searchInput.addEventListener("input", () => {
-      const query = searchInput.value.trim().toLowerCase();
-      let visibleCount = 0;
-
-      toolCards.forEach((card) => {
-        const matches = card.dataset.search.includes(query);
-        card.hidden = !matches;
-        if (matches) visibleCount += 1;
-      });
-
-      toolStatus.textContent = query
-        ? `Showing ${visibleCount} ${visibleCount === 1 ? "tool" : "tools"}`
-        : "Showing all tools";
-      noResults.hidden = visibleCount > 0;
-    });
-  </script>
-</body>
+<!doctype html>
+<html lang="en" data-beasties-container>
+  <head>
+    <meta charset="utf-8">
+    <title>Nibble Codes — Small tools for everyday tasks</title>
+    <base href="/">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="description" content="A growing collection of small, browser-based tools for everyday tasks.">
+    <meta name="theme-color" content="#f8f9f6">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CV61DS22V2"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        window.dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-CV61DS22V2');
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1969826557593579" crossorigin="anonymous"></script>
+  <style>*{box-sizing:border-box}html{background:#f8f9f6;color:#252c29;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;scroll-behavior:smooth}body{margin:0;min-height:100vh;min-width:320px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style><link rel="stylesheet" href="styles-6GEMEVQD.css" media="print" data-beasties-media="all"><noscript><link rel="stylesheet" href="styles-6GEMEVQD.css"></noscript></head>
+  <body>
+    <nc-root></nc-root>
+  <script src="main-GD4ZN2Q4.js" type="module"></script><script>document.querySelectorAll('link[data-beasties-media]').forEach(function(l){l.media=l.getAttribute('data-beasties-media');l.removeAttribute('data-beasties-media')})</script></body>
 </html>
