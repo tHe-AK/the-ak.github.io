@@ -31,7 +31,6 @@ a:focus-visible {
 
 .legal-shell {
   margin: 0 auto;
-  max-width: 1440px;
   padding: 0 24px;
 }
 
@@ -42,6 +41,8 @@ a:focus-visible {
   display: flex;
   height: 64px;
   justify-content: space-between;
+  margin: 0 -24px;
+  padding: 0 24px;
 }
 
 .legal-brand img {
@@ -173,6 +174,8 @@ a:focus-visible {
     gap: 14px;
     height: auto;
     min-height: 62px;
+    margin: 0 -16px;
+    padding: 0 16px;
   }
 
   .legal-brand img {
